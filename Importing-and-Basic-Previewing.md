@@ -14,5 +14,4 @@ To play the physics sim, click the play button at the bottom of the viewport (or
 
 <image src="https://github.com/user-attachments/assets/7e3632f0-c4df-46fa-8d97-8d445a203f64" height="500">
 
-
 If the physics suddenly stop or cut off midway through animation, change the simulation start and end values to the beginning and end frames of your animation.
