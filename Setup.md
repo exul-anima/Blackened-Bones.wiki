@@ -6,7 +6,7 @@ Aside from blender and the required addons listed in the README, you'll need the
 # Getting the Donor File
 Once you install the addon, you will need to rip a particular file from the game to act as the donor for various data needed to make it work.
 
-In your game ISO, use Dolphin to navigate to `\Fighter\ToonLink\FitToonLinkMotionEtc.pac` and rip this file. Then open the ripped file in BrawlCrate and Export (<u>**NOT**</u> Export Patched) the subfile `Havok Data [0]`. Save this file to the `\donorFile\` folder as `donor.hkx`.
+In your game ISO, use Dolphin to navigate to `\Fighter\ToonLink\FitToonLinkMotionEtc.pac` and rip this file. Then open the ripped file in BrawlCrate and Export (<u>**NOT**</u> Export Patched) the subfile `Havok Data [0]`. Save this file to the `\donorFile\` folder included with the addon as `donor.hkx`.
 
 ![image](https://github.com/user-attachments/assets/25af0b57-5266-426b-a5eb-442c9dba6dfa)
 
