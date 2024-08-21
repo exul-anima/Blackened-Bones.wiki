@@ -10,7 +10,7 @@ _The colliders of Toon Link's physics setup, with bones hidden to see them bette
 # Preview and Playback
 By default, to edit the colliders you need to be in Pose Mode. To preview how they move, switch to Object Mode. By default, you can only see the collider shapes in Pose Mode while editing. These settings can be changed later, but for now this will do.
 
-To play the physics sim, click the play button at the bottom of the viewport (or press Shift + Space). If the sim playback is choppy, pre-calculate the sim by placing the timeline's playhead at the end and going to the Outliner (in `Scene Properties > Rigid Body World > Cache`), selecting Calculate to Frame.
+To play the physics sim, click the play button at the bottom of the viewport (or press Shift + Space). If the sim playback is choppy, pre-calculate the sim by placing the timeline's playhead at the end and going to the Properties Editor (in `Scene Properties > Rigid Body World > Cache`), selecting Calculate to Frame.
 
 <image src="https://github.com/user-attachments/assets/7e3632f0-c4df-46fa-8d97-8d445a203f64" height="500">
 
