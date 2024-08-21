@@ -2,6 +2,7 @@
 - [Home][home]
 - [Setup][setup]
 - [Importing and Basic Previewing][import]
+- [Exporting][export]
 - [FAQ][faq]
 
 [home]: https://github.com/exul-anima/Blackened-Bones/wiki/Home
