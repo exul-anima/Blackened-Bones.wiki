@@ -12,6 +12,6 @@ By default, to edit the colliders you need to be in Pose Mode. To preview how th
 
 To play the physics sim, click the play button at the bottom of the viewport (or press Shift + Space). If the sim playback is choppy, pre-calculate the sim by placing the timeline's playhead at the end and going to the Outliner (in `Scene Properties > Rigid Body World > Cache`), selecting Calculate to Frame.
 
-If the physics suddenly stop or cut off midway through animation, change the simulation start and end values to the beginning and end frames of your animation.
-
 <image src="https://github.com/user-attachments/assets/7e3632f0-c4df-46fa-8d97-8d445a203f64" height="500">
+
+If the physics suddenly stop or cut off midway through animation, change the simulation start and end values to the beginning and end frames of your animation.
