@@ -1,8 +1,8 @@
 # Table of Contents
 * [Home][home]
-* [Setup][techdocs]
-* [Importing and Basic Preview][import]
+* [Setup][setup]
+* [Importing and Basic Previewing][import]
 
 [home]: https://github.com/exul-anima/Blackened-Bones/wiki/Home
 [setup]: https://github.com/exul-anima/Blackened-Bones/wiki/Setup
-[import]: https://github.com/exul-anima/Blackened-Bones/wiki/User-manual
+[import]: https://github.com/exul-anima/Blackened-Bones/wiki/Importing-and-Basic-Previewing
