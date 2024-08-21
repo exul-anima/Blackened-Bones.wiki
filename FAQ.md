@@ -12,4 +12,4 @@ Just select your armature and swap between Object Mode and Pose Mode a few times
 ### The colliders in my project have disappeared, and I can't find them in Object Mode or Pose Mode!
 **Don't worry, your colliders are still there!**
 
-This is just a rare visual bug in the underlying physics addon, and is out of my scope to fix. Luckily there's an easy workaround. Export your character's physics to HKX, start a fresh blend file and reimport your model, animation, and the physics you just exported out of your old project.
+This is just a rare visual bug in the underlying physics addon, and is out of my scope to fix. Luckily there's an easy workaround. Export your character's WIP physics to HKX, start a fresh blend file and reimport your model, animation, and the physics you just exported out of your old project.
